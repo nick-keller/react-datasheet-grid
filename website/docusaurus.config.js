@@ -104,6 +104,11 @@ module.exports = {
               to: 'https://licensemanager.dev/',
               rel: '',
             },
+            {
+              label: 'Monoki: Wishlists without duplicate gifts',
+              to: 'https://monoki.gift/',
+              rel: '',
+            },
           ],
         },
       ],

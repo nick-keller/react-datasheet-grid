@@ -66,7 +66,7 @@ html[data-theme='dark'] .feature:nth-child(odd) {
 }
 
 .partner {
-  max-width: 900px;
+  max-width: 1100px;
   margin: 40px auto;
   position: relative;
   background: white;

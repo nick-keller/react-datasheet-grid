@@ -139,6 +139,26 @@ export default function Home() {
               </p>
             </aside>
           </div>
+          <div className={styles.partnerItem}>
+            <figure>
+              <a href="https://monoki.gift/" style={{ width: '170px' }}>
+                <img
+                  src={useBaseUrl('/img/monoki.svg')}
+                  alt="Monoki"
+                  style={{ display: 'block', width: '100%' }}
+                />
+              </a>
+            </figure>
+            <aside>
+              <p>
+                <a href="https://monoki.gift/">Monoki</a> is the wishlist that
+                says no to “meh” gifts. Create your list, share the link, and
+                let everyone <b>reserve a gift</b>: no more duplicates, and the{' '}
+                <b>surprise stays intact</b>. Free, and your loved ones don't
+                even need an account.
+              </p>
+            </aside>
+          </div>
         </div>
       </section>
       <hr />
