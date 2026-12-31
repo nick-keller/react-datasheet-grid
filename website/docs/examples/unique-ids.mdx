@@ -5,7 +5,18 @@ import UniqueIds from '../../src/demos/uniqueIds'
 
 # Adding unique ids to rows
 
-Having a unique id on each row can be achieved using both the `createRow` and `duplicateRow` props.
+Use `createRow` and `duplicateRow` to give each new row a unique id. The `genId()` helper in these examples
+comes from your application. The grid doesn't export it.
+
+The demo uses a counter inside the component. React's `useRef` keeps the counter across renders:
+
+```tsx
+const counter = useRef(1)
+const genId = () => counter.current++
+```
+
+The demo also uses `genId()` to create its initial rows. If you load existing rows, choose a generator
+that won't reuse any of their ids.
 
 Try deleting, creating, or duplicating rows:
 
