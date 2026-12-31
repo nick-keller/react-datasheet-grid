@@ -510,6 +510,7 @@
   box-sizing: border-box;
   background: none;
   padding: 0 10px;
+  font-family: inherit;
   font-size: 1rem;
   outline: none;
 }
